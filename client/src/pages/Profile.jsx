@@ -1,0 +1,3 @@
+import { User, Mail, ShieldCheck } from "lucide-react";
+import { useAuth } from "../context/AuthContext";
+export default function Profile(){const {user}=useAuth();return <div className="content-page narrow"><div className="page-title"><div><div className="eyebrow">ACCOUNT</div><h1>Profile</h1><p>Your authenticated account details.</p></div></div><section className="panel profile-card"><div className="profile-avatar"><User/></div><h2>{user?.name}</h2><p>{user?.email}</p><div className="profile-security"><ShieldCheck/><div><b>Authentication protected</b><span>Your account password is stored as a bcrypt hash, never as plaintext.</span></div></div></section></div>}
